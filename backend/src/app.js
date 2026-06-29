@@ -10,7 +10,7 @@ const app=express();
 
 app.use(cors(
     {
-        origin:"http://localhost:3000",
+        origin:"https://quality-project-wm4j.onrender.com",
         credentials:true
     }
 ))
